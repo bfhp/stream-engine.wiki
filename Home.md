@@ -7,21 +7,31 @@ TypeScript. Choose the guide that matches your work.
 
 The [Administrator Guide](https://github.com/bfhp/stream-engine/wiki/Administrator-Guide) is for people responsible
 for a Stream Engine site. It starts with server requirements and installation
-and will cover configuration, content and routing, users and permissions,
-scheduled work, backups, upgrades, troubleshooting, and removal.
+and covers configuration, content and routing, users and permissions,
+appearance and files, scheduled work, backups, upgrades, troubleshooting, and
+removal.
 
 Start here if you need to deploy or operate a site:
 
 1. [Check the requirements](https://github.com/bfhp/stream-engine/wiki/Administrator-Requirements).
 2. [Install Stream Engine](https://github.com/bfhp/stream-engine/wiki/Administrator-Installation).
-3. Continue with the next operational chapter listed in the
-   [Administrator Guide](https://github.com/bfhp/stream-engine/wiki/Administrator-Guide).
+3. [Complete the initial configuration](https://github.com/bfhp/stream-engine/wiki/Administrator-Configuration).
+4. [Publish content and configure routing](https://github.com/bfhp/stream-engine/wiki/Administrator-Content-and-Routing).
+5. [Manage users and permissions](https://github.com/bfhp/stream-engine/wiki/Administrator-Users-and-Permissions).
+6. [Configure appearance, navigation, and files](https://github.com/bfhp/stream-engine/wiki/Administrator-Appearance-and-Files).
+7. [Configure and verify scheduled tasks](https://github.com/bfhp/stream-engine/wiki/Administrator-Scheduler).
+8. [Establish routine operational checks](https://github.com/bfhp/stream-engine/wiki/Administrator-Routine-Operations).
+9. [Configure and test backup recovery](https://github.com/bfhp/stream-engine/wiki/Administrator-Backups-and-Restore).
+10. [Plan upgrades and complete rollback drills](https://github.com/bfhp/stream-engine/wiki/Administrator-Upgrades-and-Rollback).
+11. [Diagnose operational problems safely](https://github.com/bfhp/stream-engine/wiki/Administrator-Troubleshooting).
+12. [Retire or uninstall a site](https://github.com/bfhp/stream-engine/wiki/Administrator-Uninstallation).
 
 ## Developer Guide
 
 The Developer Guide will explain the architecture, extension contracts,
-development workflow, testing, releases, and contribution process. It will be
-added after the Administrator Guide reaches an operationally complete state.
+development workflow, testing, releases, and contribution process. It is the
+next documentation phase now that the Administrator Guide covers the complete
+site lifecycle.
 
 > [!IMPORTANT]
 > Stream Engine is under active development and is not yet recommended for

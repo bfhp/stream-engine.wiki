@@ -107,9 +107,11 @@ server {
 }
 ```
 
-If `UPLOADS_DIR` points elsewhere, update the `/uploads/` alias. If uploads use
-S3-compatible storage, configure the object-storage variables after the core
-installation and apply the access policy required by that provider.
+If `UPLOADS_DIR` points elsewhere, update the `/uploads/` alias. Runtime uploads
+in the current release use local filesystem storage; setting the available
+`OBJECT_STORAGE_*` reference variables does not switch this backend. See
+[Current object-storage integration](https://github.com/bfhp/stream-engine/wiki/Administrator-Configuration#current-object-storage-integration)
+for the exact boundary.
 
 Test and reload Nginx using the commands provided by your distribution. For
 example:
@@ -285,10 +287,10 @@ Perform every check before directing public traffic to the site:
 
 Production installations select OS scheduler mode by default. The site is not
 operationally complete until `bin/cron.php` runs once per minute and its result
-has been verified. The Scheduler chapter will consolidate those instructions;
-until then, use the repository's existing
-[`docs/CRON.md`](https://github.com/bfhp/stream-engine/blob/main/docs/CRON.md)
-runbook.
+has been verified. Follow
+[Scheduler and background tasks](https://github.com/bfhp/stream-engine/wiki/Administrator-Scheduler)
+to configure cron, a systemd timer, or a container scheduler and verify task
+history.
 
 ## Local evaluation with Docker Compose
 
@@ -316,7 +318,9 @@ Open `http://localhost:5000`. Use these installer values:
 | Database username | `user` |
 | Database password | `password` |
 
-The Compose environment also starts Memcached, MinIO, and the scheduler. Its
+The Compose environment also starts Memcached, MinIO, and the scheduler. MinIO
+is present for object-storage development, but the stack does not create its
+configured bucket and current runtime uploads remain local. The environment's
 credentials, published ports, bind mounts, and development mode are unsuitable
 for an untrusted network.
 
@@ -350,4 +354,4 @@ Do not include `.env`, passwords, installation tokens, session cookies, or raw
 secret-bearing logs in a public issue. Report the Stream Engine release, PHP
 and MariaDB versions, deployment model, failed check, and a redacted error.
 
-[Back: Requirements](https://github.com/bfhp/stream-engine/wiki/Administrator-Requirements) · [Guide overview](https://github.com/bfhp/stream-engine/wiki/Administrator-Guide)
+[Back: Requirements](https://github.com/bfhp/stream-engine/wiki/Administrator-Requirements) · [Administrator Guide](https://github.com/bfhp/stream-engine/wiki/Administrator-Guide) · [Next: Initial configuration](https://github.com/bfhp/stream-engine/wiki/Administrator-Configuration)

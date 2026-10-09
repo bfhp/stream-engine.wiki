@@ -24,23 +24,44 @@ so explicitly.
 2. [Installation](https://github.com/bfhp/stream-engine/wiki/Administrator-Installation) — install a release with
    Composer, configure Nginx and PHP-FPM, run the protected web installer or
    CLI installer, and verify the result.
+3. [Initial configuration](https://github.com/bfhp/stream-engine/wiki/Administrator-Configuration) — configure the
+   deployment environment, email, cache, uploads, site identity, branding,
+   registration, and CAPTCHA.
+4. [Content, pages, and routing](https://github.com/bfhp/stream-engine/wiki/Administrator-Content-and-Routing) — create
+   content, expose it through safe routes and page actions, control access,
+   add navigation, and verify sitemap behavior.
+5. [Users and permissions](https://github.com/bfhp/stream-engine/wiki/Administrator-Users-and-Permissions) — operate
+   accounts, assign global roles, suspend access, protect administrator
+   continuity, and distinguish page, content, ownership, and community rules.
+6. [Appearance, navigation, and files](https://github.com/bfhp/stream-engine/wiki/Administrator-Appearance-and-Files) — select
+   and preview themes, manage branding, menus and widgets, and operate the
+   local uploads File Browser safely.
+7. [Scheduler and background tasks](https://github.com/bfhp/stream-engine/wiki/Administrator-Scheduler) — configure a
+   once-per-minute runner, control registered tasks, inspect execution history,
+   and diagnose delayed or failed work.
+8. [Routine operations](https://github.com/bfhp/stream-engine/wiki/Administrator-Routine-Operations) — monitor the
+   application and its dependencies, review logs, queues, capacity, accounts,
+   migrations, and updates, and follow daily, weekly, and monthly checklists.
+9. [Backups and restore](https://github.com/bfhp/stream-engine/wiki/Administrator-Backups-and-Restore) — protect every
+   persistent state component with external tooling, retain encrypted off-host
+   copies, and practise isolated and production recovery.
+10. [Upgrades and rollback](https://github.com/bfhp/stream-engine/wiki/Administrator-Upgrades-and-Rollback) — evaluate and
+    rehearse a release, coordinate backups, writers, migrations, caches, and
+    smoke tests, and restore matching code, database, and files when rollback
+    is required.
+11. [Troubleshooting](https://github.com/bfhp/stream-engine/wiki/Administrator-Troubleshooting) — diagnose symptoms by
+    separating proxy, PHP, database, cache, filesystem, scheduler, mail,
+    upload, theme, and deployment failures while preserving safe evidence.
+12. [Uninstallation](https://github.com/bfhp/stream-engine/wiki/Administrator-Uninstallation) — retire or permanently
+    remove a site through a final recovery set, controlled shutdown, exact
+    resource deletion, credential revocation, and external verification.
 
-## Planned lifecycle chapters
+## Lifecycle coverage
 
-The following chapters will be added incrementally. A chapter is included in
-the published navigation only after its instructions have been checked against
-the current application.
-
-3. Initial configuration
-4. Content, pages, and routing
-5. Users and permissions
-6. Appearance, navigation, and files
-7. Scheduler and background tasks
-8. Routine operations
-9. Backups and restore
-10. Upgrades and rollback
-11. Troubleshooting
-12. Uninstallation
+The guide now covers the full administrator lifecycle from host preparation
+through permanent removal. Commands and provider-specific operations must
+still be rehearsed against the deployment model used by the site before they
+are relied on in production.
 
 ## Administrative boundaries
 
@@ -49,14 +70,14 @@ remains responsible for the surrounding platform, including:
 
 - operating-system and container security updates;
 - TLS certificates, DNS, firewall rules, and reverse proxies;
-- MariaDB, Memcached, SMTP, and object-storage availability;
+- MariaDB, Memcached, SMTP, and local upload-storage availability;
 - scheduled execution of the Stream Engine task runner;
 - monitoring, capacity, and log retention; and
 - backup scheduling, off-host storage, and restore testing.
 
-The engine will not implement its own backup scheduler. The backup chapter will
-provide operating-system and container examples for protecting all required
-state.
+The engine does not implement its own backup scheduler. The backup chapter
+provides operating-system and container examples for protecting all required
+state with external tooling.
 
 ## Conventions used by this guide
 

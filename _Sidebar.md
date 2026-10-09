@@ -7,7 +7,17 @@
 - [Guide overview](https://github.com/bfhp/stream-engine/wiki/Administrator-Guide)
 - [Requirements](https://github.com/bfhp/stream-engine/wiki/Administrator-Requirements)
 - [Installation](https://github.com/bfhp/stream-engine/wiki/Administrator-Installation)
+- [Initial configuration](https://github.com/bfhp/stream-engine/wiki/Administrator-Configuration)
+- [Content, pages, and routing](https://github.com/bfhp/stream-engine/wiki/Administrator-Content-and-Routing)
+- [Users and permissions](https://github.com/bfhp/stream-engine/wiki/Administrator-Users-and-Permissions)
+- [Appearance, navigation, and files](https://github.com/bfhp/stream-engine/wiki/Administrator-Appearance-and-Files)
+- [Scheduler and background tasks](https://github.com/bfhp/stream-engine/wiki/Administrator-Scheduler)
+- [Routine operations](https://github.com/bfhp/stream-engine/wiki/Administrator-Routine-Operations)
+- [Backups and restore](https://github.com/bfhp/stream-engine/wiki/Administrator-Backups-and-Restore)
+- [Upgrades and rollback](https://github.com/bfhp/stream-engine/wiki/Administrator-Upgrades-and-Rollback)
+- [Troubleshooting](https://github.com/bfhp/stream-engine/wiki/Administrator-Troubleshooting)
+- [Uninstallation](https://github.com/bfhp/stream-engine/wiki/Administrator-Uninstallation)
 
 ### Developer Guide
 
-Coming after the Administrator Guide.
+Planned next; not yet published.
