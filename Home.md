@@ -44,8 +44,26 @@ contracts. Use [Pages and routing](https://github.com/bfhp/stream-engine/wiki/De
 page trees, dynamic patterns, content bindings, canonical URLs, or route
 access. Use [Themes](https://github.com/bfhp/stream-engine/wiki/Developer-Themes) to create a public-site presentation
 layer, declare its manifest and assets, override templates, and preserve the
-shared browser UI contract. Further extension chapters will follow as their
-existing source documents are reconciled.
+shared browser UI contract. Use [Frontend development](https://github.com/bfhp/stream-engine/wiki/Developer-Frontend)
+for TypeScript and React organization, Vite entries, shared browser utilities,
+localization, tests, builds, and committed release assets. Use
+[API and security](https://github.com/bfhp/stream-engine/wiki/Developer-API-and-Security) to add versioned JSON routes,
+enforce authentication, authorization and CSRF, validate untrusted data, and
+review output, uploads, secrets, and external-service boundaries. Use
+[Testing](https://github.com/bfhp/stream-engine/wiki/Developer-Testing) to select unit and integration boundaries,
+write PHPUnit and Vitest regressions, run disposable-database tests and
+coverage, and reproduce the continuous-integration gates. Use
+[Localization and accessibility](https://github.com/bfhp/stream-engine/wiki/Developer-Localization-and-Accessibility)
+for catalog ownership, plural/date/time formatting, RTL and bidirectional
+content, semantic markup, keyboard and assistive-technology contracts, and
+their verification. Use [Performance](https://github.com/bfhp/stream-engine/wiki/Developer-Performance) to design
+indexed access paths, bounded request and background work, safe caching, and
+reproducible measurements. Use [Releases](https://github.com/bfhp/stream-engine/wiki/Developer-Releases) to synchronize
+version metadata and release notes, rebuild snapshots and assets, verify clean
+installation and upgrades, tag the reviewed commit, and check public
+distribution. Use [Contributing](https://github.com/bfhp/stream-engine/wiki/Developer-Contributing) for the complete
+open-source workflow from issue scope and a fork through tests, pull-request
+review, CI, licensing, and merge readiness.
 
 > [!IMPORTANT]
 > Stream Engine is under active development and is not yet recommended for

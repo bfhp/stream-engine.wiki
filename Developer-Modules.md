@@ -330,6 +330,10 @@ Module browser code can import shared engine utilities through the
 `@stream-engine` alias. Rebuild the frontend after adding or removing an entry
 and deploy PHP and generated assets from the same revision.
 
+Follow [Frontend development](https://github.com/bfhp/stream-engine/wiki/Developer-Frontend)
+for entry discovery, stable outputs, page integration, admin extension wiring,
+localization, tests, and committed build artifacts.
+
 ## Database changes
 
 There is no module-local migration discovery. A site module that requires
@@ -398,7 +402,9 @@ requests. Declare allowed request methods in the page definition.
 
 API paths are an explicit public contract. Do not infer security from a hidden
 admin link, and do not expose internal exceptions or credentials in a JSON
-response. The dedicated API and security chapter will expand this contract.
+response. Follow the complete route, response, authorization, validation, and
+review contract in
+[API and security](https://github.com/bfhp/stream-engine/wiki/Developer-API-and-Security).
 
 ## Scheduled tasks
 
@@ -458,6 +464,10 @@ fallback key. Server translation falls back from the selected locale to its
 base locale, then English, then the key; browser labels fall back to English
 and then the key. Do not document a module-local language directory until the
 loader actually supports one.
+
+Follow [Localization and accessibility](https://github.com/bfhp/stream-engine/wiki/Developer-Localization-and-Accessibility)
+for key ownership, catalog parity, browser builds, plural/date/time behavior,
+RTL and bidirectional content, and accessible UI review.
 
 ## Removing a module
 

@@ -190,8 +190,9 @@ widgets, theme metadata, breadcrumbs, and request runtime before rendering.
 
 For non-HTML pages, the engine verifies the page's declared HTTP methods and
 calls `callApi(Page, params)`. The current API controller contract writes the
-response; it does not return a response object. The API and security chapter
-will document response bodies, authentication, CSRF, and validation in detail.
+response; it does not return a response object. See
+[API and security](https://github.com/bfhp/stream-engine/wiki/Developer-API-and-Security)
+for response bodies, authentication, authorization, CSRF, and validation.
 
 ## Templates and themes
 
@@ -294,6 +295,9 @@ other module entries.
 The application references compiled `/assets/` paths. Keep PHP/templates and
 their matching assets in the same deployment and rebuild after changing an
 entry point, translation catalog, module registration, or imported source.
+The complete source ownership, entry-point, runtime integration, admin
+extension, localization, test, and generated-asset contract is documented in
+[Frontend development](https://github.com/bfhp/stream-engine/wiki/Developer-Frontend).
 
 ## Background-task flow
 
@@ -340,5 +344,8 @@ Before adding a class or dependency, ask:
    site's module assets.
 6. Does the change cross an existing contract? Update the relevant guide and
    add tests at the boundary, not only inside the new class.
+
+For indexed persistence access, cache semantics, bounded work, and measurement,
+continue with [Performance](https://github.com/bfhp/stream-engine/wiki/Developer-Performance).
 
 [Back: Getting started](https://github.com/bfhp/stream-engine/wiki/Developer-Getting-Started) · [Developer Guide](https://github.com/bfhp/stream-engine/wiki/Developer-Guide) · [Next: Database and migrations](https://github.com/bfhp/stream-engine/wiki/Developer-Database-and-Migrations)

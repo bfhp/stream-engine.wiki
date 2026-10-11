@@ -26,7 +26,8 @@ starting, but you should be comfortable with Git and command-line tools.
 3. Use the relevant extension chapter before adding a module, page action,
    theme, frontend entry point, or migration.
 4. Complete the security, test, documentation, and compatibility checks before
-   opening a pull request against `main`.
+   opening a pull request against `main`, following
+   [Contributing](https://github.com/bfhp/stream-engine/wiki/Developer-Contributing).
 
 ## Current chapters
 
@@ -48,24 +49,35 @@ starting, but you should be comfortable with Git and command-line tools.
 6. [Themes](https://github.com/bfhp/stream-engine/wiki/Developer-Themes) — create and discover themes, define manifests
    and settings, inherit templates and assets, override module presentation,
    preserve the browser UI contract, and test compatibility.
+7. [Frontend development](https://github.com/bfhp/stream-engine/wiki/Developer-Frontend) — organize TypeScript and
+   React code, define Vite entries, integrate public and administration
+   features, localize and test browser behavior, and ship generated assets.
+8. [API and security](https://github.com/bfhp/stream-engine/wiki/Developer-API-and-Security) — register versioned JSON
+   routes, define success and error contracts, enforce authentication,
+   authorization and CSRF, validate input, and protect output, uploads, and
+   secrets.
+9. [Testing](https://github.com/bfhp/stream-engine/wiki/Developer-Testing) — choose truthful unit, component, repository,
+   integration, and browser test scopes; manage fixtures and external state;
+   run coverage; write regressions; and reproduce continuous integration.
+10. [Localization and accessibility](https://github.com/bfhp/stream-engine/wiki/Developer-Localization-and-Accessibility) — maintain server and browser
+    catalogs, plural/date/time and RTL behavior, semantic and keyboard
+    contracts, assistive-technology expectations, and honest verification.
+11. [Performance](https://github.com/bfhp/stream-engine/wiki/Developer-Performance) — design indexed access paths,
+    prevent repeated and unbounded work, use caches safely, measure request,
+    background, and frontend cost, and document current platform limits.
+12. [Releases](https://github.com/bfhp/stream-engine/wiki/Developer-Releases) — choose and synchronize a version,
+    prepare release notes, snapshots and assets, test clean installation and
+    upgrades, tag an immutable commit, and verify public distribution.
+13. [Contributing](https://github.com/bfhp/stream-engine/wiki/Developer-Contributing) — scope an issue, work from a
+    fork and focused branch, preserve project contracts, submit evidence with a
+    pull request to `main`, respond to review, and meet the definition of done.
 
-## Planned chapters
+## Guide maintenance
 
-The guide will be expanded in this order as existing source documents and
-implementation contracts are reconciled:
-
-1. Frontend development
-2. API and security
-3. Testing
-4. Localization and accessibility
-5. Performance
-6. Releases
-7. Contributing
-
-Until a chapter is published, use the existing documents linked from the
-[repository README](https://github.com/bfhp/stream-engine#architecture). They
-remain authoritative until their material is migrated and replaced with a
-short relocation notice.
+The planned core chapter set is now published. Keep each chapter synchronized
+with the implementation in the same pull request that changes its contract.
+Add another page only when it has distinct ownership and lifecycle; otherwise
+extend the existing canonical chapter so guidance cannot drift between pages.
 
 ## Documentation conventions
 

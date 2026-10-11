@@ -62,7 +62,8 @@ git switch -c describe-the-change
 ```
 
 Use a short branch name that describes one coherent change. A complete pull
-request workflow will be documented in the contributing chapter.
+request workflow is documented in
+[Contributing](https://github.com/bfhp/stream-engine/wiki/Developer-Contributing).
 
 ## Recommended Docker setup
 
@@ -238,6 +239,9 @@ composer test:coverage-html
 ```
 
 The HTML report is written to `coverage/` and is ignored by Git.
+See [Testing](https://github.com/bfhp/stream-engine/wiki/Developer-Testing) for
+test scope, fixtures, database safety, focused runs, regression practice,
+coverage expectations, and exact CI parity.
 
 ## Know the repository layout
 
