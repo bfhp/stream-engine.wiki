@@ -28,10 +28,24 @@ Start here if you need to deploy or operate a site:
 
 ## Developer Guide
 
-The Developer Guide will explain the architecture, extension contracts,
-development workflow, testing, releases, and contribution process. It is the
-next documentation phase now that the Administrator Guide covers the complete
-site lifecycle.
+The [Developer Guide](https://github.com/bfhp/stream-engine/wiki/Developer-Guide) is for people who want to
+understand the architecture, extend the engine, test changes, and contribute
+them to the open-source project.
+
+Start with [Getting started](https://github.com/bfhp/stream-engine/wiki/Developer-Getting-Started) to prepare a
+checkout, install a local site, build the frontend, and run the baseline checks.
+Continue with [Architecture and request flow](https://github.com/bfhp/stream-engine/wiki/Developer-Architecture) before
+changing bootstrap, routing, rendering, caching, or background-task behavior.
+Use [Database and migrations](https://github.com/bfhp/stream-engine/wiki/Developer-Database-and-Migrations) for schema
+changes, data migrations, migration state, and fresh-install snapshots.
+Use [Modules](https://github.com/bfhp/stream-engine/wiki/Developer-Modules) to add site features while preserving
+autoloading, dependency, routing, template, frontend, API, cron, and removal
+contracts. Use [Pages and routing](https://github.com/bfhp/stream-engine/wiki/Developer-Pages-and-Routing) when changing
+page trees, dynamic patterns, content bindings, canonical URLs, or route
+access. Use [Themes](https://github.com/bfhp/stream-engine/wiki/Developer-Themes) to create a public-site presentation
+layer, declare its manifest and assets, override templates, and preserve the
+shared browser UI contract. Further extension chapters will follow as their
+existing source documents are reconciled.
 
 > [!IMPORTANT]
 > Stream Engine is under active development and is not yet recommended for
